@@ -1,7 +1,5 @@
-##### [project proposal template]
 
-(Project Name)
-# The flying car 
+# The wardrobe organizer  
 
 (Description of the project in one or two lines)
 ##### A car that flys, domestically 
