@@ -1,7 +1,6 @@
 
 # The wardrobe organizer  
 
-(Description of the project in one or two lines)
 ##### A car that flys, domestically 
 
 #### User Story
