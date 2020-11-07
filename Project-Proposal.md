@@ -1,64 +1,26 @@
 
 # The wardrobe organizer  
 
-##### A car that flys, domestically 
+##### App that allows user to quickly search through their wardrobe and update trends/ styles.
 
 #### User Story
->**WHO**: As a _____ 
->**WHAT**: I'd like to ______
->**WHY**: So that _____
-
->**WHO**: As someone who doesn't have time for traffic, and has been expecting this since the 90's 
->**WHAT**: I'd like to fly my car to work
->**WHY**: So that I will arrive safely, quickly, and amazingly to work and back.
+>**WHO**: As a user 
+>**WHAT**: I'd like to present a way of organizing my closet 
+>**WHY**: So that I can reduce my time spend and money.
 
 #### Why? / a solution to a problem / motivation
-   - To shorten commute time
-   - reduce car accidents
-   - enjoy the view and experience
+   - Manage your time and money on shopping
+   - Donate for good causes
+   - Make a better decision on styles that would match your needs and budget. 
 
-#### Tech stack (libraries/frameworks/APIs/technolegy/languages)
-- javascript, css, HTML.
-- local storage web API
-- material design: https://material.io/design
-- johnn-five.js: http://johnny-five.io/
+#### Tech stack (libraries/frameworks/APIs/technology/languages)
+- Express
+- Mysqul & handlebar
+- API database
+- Node.js
+- Javascript, HTML 
 
 #### resources
-##### Layout diagram:
-   - img / link or both..
-```
-
-                                     @@@@@@@@@@@@@@@(       
-                                  *@@@@@@@@@@@@@@@@@@@@/    
-                                @@@@,               .@@@    
-         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#     
-        @@@                @@@@@@                           
-        #@@@@@@@@@@@@@@@@@@@@ @@@                           
-                              @@@                           
-                              @@@                           
-                       @@@@@@@@@@@@@@@@@@@@@                
-                     @@@@@&   @@@.      &@@@@@              
-     @@@@@&        *@@@@@     @@@         &@@@@@            
-   #@@&  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   
-    @@@@@@@@      @@@@@                              @@@@   
-      &@@#        @@@@@                              @@@@   
-                  @@@@@ &@@@@@@@@*        &@@@@@@@@* @@@@   
-                  @@@@@@@@@@,(@@@@@@@@@@@@@@@@,(@@@@@@@@@   
-                  @@@@@@@@@@ .@@@@@@@@@@@@@@@@ .@@@@@@@@@   
-                        @@@@@@@@@%        @@@@@@@@@%        
-                            ..                ..       
-```
-**sprint timeline/schedule**
-| day | deliverable
-|-|-|
-|day 1| project proposal, repo, project board, wireframe-user-flow diagram| 
-|day 2| complete project board, html-base, split into issues, green light project| 
-|day 3| check in, try to finalize issues| 
-|**day 4**| **mvp done** - get feedback| 
-|day 5| implement last feedback, ui/cosmetics, practice presentation| 
-|day 6| presentation|
-
-**github repo**: github.com/myrepo
-**github project board**: github.com/myboard
-**live** master - github pages: github.io/myproject
+- Github
+- Heroku
 
