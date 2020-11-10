@@ -9,7 +9,7 @@
 
 #### Why? / a solution to a problem / motivation
    - Manage your home space smart 
-   - Store the things you love in better place 
+   - Store the things you love in place nearby and save money
    - Save money by not buying same things each season(Trends are circling why not use old new things again)  
 
 #### Tech stack (libraries/frameworks/APIs/technology/languages)
@@ -19,10 +19,19 @@
 - Node.js
 - Javascript, HTML 
 
-##Schedule
+#### Acceptance Criteria
+1. User can create account and save items    
 
 
-#### resources
+#### Schedule
+DAY 1 
+DAY 2
+DAY 3 
+DAY 4 
+DAY 5 
+
+
+#### Resources
 - Github
 - Heroku
 
