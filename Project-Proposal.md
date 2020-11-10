@@ -1,6 +1,6 @@
-##Fennec 
+#Fennec 
 
-# Application which helps you to get more home space without giving away things you love.  
+##Application which helps you to get more home space without giving away things you love.  
 
 #### User Story
 >**WHO**: As a user 
