@@ -1,4 +1,4 @@
-#### Fennec 
+#### SpaceAll 
 
 #### Application which helps you to get more home space without giving away things you love.  
 
