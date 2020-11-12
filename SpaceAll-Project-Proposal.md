@@ -16,6 +16,10 @@
 - Express
 - Mysqul & handlebar
 - API database
+-Handlebars.js
+-Sequelize ORM
+-Heroku
+
 - Node.js
 - Javascript, HTML 
 
