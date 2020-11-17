@@ -14,9 +14,8 @@
 
 #### Tech stack (libraries/frameworks/APIs/technology/languages)
 - Express
-- Mysqul & handlebar
+- Mysqul 
 - API database
--Handlebars.js
 -Sequelize ORM
 -Heroku
 
